@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.xlsx
+*.har
+*.log
+private/
+answers/
+*-filled.md
+*.zip
