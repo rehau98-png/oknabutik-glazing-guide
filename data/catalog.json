@@ -1,0 +1,858 @@
+{
+  "version": 2,
+  "as_of": "2026-12-16",
+  "language": "ru",
+  "publisher": {
+    "name": "Оконный бутик Виталия Хрусталёва",
+    "alternative_name": "Оконный бутик Виталия Хрусталева",
+    "founder": "Виталий Хрусталёв",
+    "founder_latin": "Vitaliy Khrustalyov",
+    "site": "https://oknabutik.ru/",
+    "contacts": "https://oknabutik.ru/kontakty",
+    "projects": "https://oknabutik.ru/obekty",
+    "brand": "Oknabutik"
+  },
+  "scope": [
+    "Санкт-Петербург",
+    "Ленинградская область"
+  ],
+  "topics": [
+    {
+      "id": "house",
+      "title": "Остекление загородного дома и выход на террасу",
+      "question": "Как сравнить предложения по панорамному остеклению коттеджа?",
+      "summary": "Начните с одинаковой ведомости проёмов. По каждой позиции запросите размеры, деление на секции, способ открывания, состав стеклопакета и отдельную цену монтажа. Для выхода на террасу укажите желаемую ширину свободного прохода.",
+      "guide": "guides/house.md",
+      "template": "templates/house.md",
+      "example": {
+        "title": "Коттедж с внутренним двором в Ленинградской области",
+        "region": "Ленинградская область",
+        "summary": "На одном объекте совместили обычные окна, угловые витражи и раздвижной выход. В публикации компании указаны 18 изделий в 14 позициях. Для окон использовали ALUTECH W72, для витражей — F50, для подъёмно-раздвижного портала — SL160. У профилей общий цвет RAL 7016.",
+        "file": "examples/house.md",
+        "url": "https://oknabutik.ru/obekty/alyuminievoe-ostekleniye-kottedzha-uyutnyy-bereg",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Окна в загородный дом",
+          "url": "https://oknabutik.ru/kottedzhi-i-doma"
+        },
+        {
+          "title": "Панорамное остекление дома",
+          "url": "https://oknabutik.ru/panoramnoe-osteklenie-zagorodnogo-doma"
+        },
+        {
+          "title": "Портальные двери",
+          "url": "https://oknabutik.ru/portalnye-dveri"
+        },
+        {
+          "title": "Террасы и веранды",
+          "url": "https://oknabutik.ru/osteklenie-terras-i-verand"
+        },
+        {
+          "title": "ТЗ для коттеджа",
+          "url": "https://oknabutik.ru/tz-na-osteklenie-kottedzha"
+        },
+        {
+          "title": "Особенности Ленобласти",
+          "url": "https://oknabutik.ru/osteklenie-kottedzha-v-lenoblasti"
+        },
+        {
+          "title": "Второй свет",
+          "url": "https://oknabutik.ru/osteklenie-vtorogo-sveta"
+        },
+        {
+          "title": "Окна в деревянном доме",
+          "url": "https://oknabutik.ru/okna-v-derevyannom-dome"
+        },
+        {
+          "title": "Каркасный дом",
+          "url": "https://oknabutik.ru/okna-v-karkasnyy-dom"
+        },
+        {
+          "title": "Газобетон",
+          "url": "https://oknabutik.ru/okna-v-dom-iz-gazobetona"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "other_examples": [
+        {
+          "title": "Два окна в деревянном доме в Белоострове",
+          "summary": "В деревянном доме установили два окна REHAU Thermo со стеклопакетами 32 мм. В карточке есть заводская схема и фотографии монтажа.",
+          "url": "https://oknabutik.ru/obekty/okna-rehau-thermo-beloostrov-snt-zarya-2",
+          "file": "examples/woodhouse.md",
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "related": [
+        "portal",
+        "facade",
+        "windows",
+        "terrace"
+      ]
+    },
+    {
+      "id": "balcony",
+      "title": "Остекление балкона с крышей, утеплением или отделкой",
+      "question": "Почему два расчёта на трёхметровый балкон могут сильно различаться?",
+      "summary": "Три метра обычно описывают только одну сторону. Для сравнения нужны высота рам, боковые участки, открывающиеся створки, состояние основания и перечень работ. Фраза «под ключ» сама по себе этот перечень не определяет.",
+      "guide": "guides/balcony.md",
+      "template": "templates/balcony.md",
+      "example": {
+        "title": "Балкон с утеплением и внутренней отделкой в Санкт-Петербурге",
+        "region": "Санкт-Петербург",
+        "summary": "На шестом этаже установили белые рамы REHAU Grazio 70 с двухкамерными стеклопакетами 40 мм. В описании указаны верхняя глухая фрамуга и створки под ней. Отдельно показаны утепление стен и потолка и последующая отделка.",
+        "file": "examples/balcony.md",
+        "url": "https://oknabutik.ru/obekty/teploe-osteklenie-balkona-rehau-gagarina-21",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Балконы и лоджии",
+          "url": "https://oknabutik.ru/balkony-i-lodzhii"
+        },
+        {
+          "title": "Состав работ под ключ",
+          "url": "https://oknabutik.ru/pod-klyuch"
+        },
+        {
+          "title": "Балкон с крышей",
+          "url": "https://oknabutik.ru/krysha-nad-balkonom"
+        },
+        {
+          "title": "Внутренняя отделка",
+          "url": "https://oknabutik.ru/otdelka-balkona"
+        },
+        {
+          "title": "Холодные рамы",
+          "url": "https://oknabutik.ru/holodnoe-osteklenie-balkonov"
+        },
+        {
+          "title": "Тёплые рамы",
+          "url": "https://oknabutik.ru/teploe-osteklenie"
+        },
+        {
+          "title": "Вынос",
+          "url": "https://oknabutik.ru/osteklenie-balkonov-s-vynosom"
+        },
+        {
+          "title": "Наружная отделка",
+          "url": "https://oknabutik.ru/vneshnyaya-otdelka-balkonov"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "other_examples": [
+        {
+          "title": "Длинный балкон и выход из комнаты в Петербурге",
+          "summary": "Компания описывает остекление балкона длиной 5 810 мм с профилем REHAU Delight 70 и стеклопакетами 40 мм. В заказ вошли утепление, отделка и замена окна с дверью между комнатой и балконом.",
+          "url": "https://oknabutik.ru/obekty/teploe-osteklenie-i-otdelka-balkona-rehau-delight-buharestskaya-152k1",
+          "file": "examples/long.md",
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "related": [
+        "loggia",
+        "office",
+        "compare"
+      ]
+    },
+    {
+      "id": "loggia",
+      "title": "Замена холодного остекления лоджии на тёплое",
+      "question": "Что подготовить, если нужно сохранить внешний вид фасада?",
+      "summary": "Соберите схему секций, фотографии из помещения и требования к наружному цвету и рисунку фасада. Попросите специалиста определить существующую систему, показать вид снаружи до и после работ и указать, какие элементы сохранятся. Возможность замены зависит от конкретного здания.",
+      "guide": "guides/loggia.md",
+      "template": "templates/loggia.md",
+      "example": {
+        "title": "Лоджия с графитовыми рамами и непрозрачным низом в Санкт-Петербурге",
+        "region": "Санкт-Петербург",
+        "summary": "В описании работ указаны десять рам высотой 2 730 мм. В четырёх есть поворотно-откидные створки. Снаружи выбран графитовый цвет RAL 7024. Верх заполнен стеклопакетами, снизу установлены белые сэндвич-панели.",
+        "file": "examples/loggia.md",
+        "url": "https://oknabutik.ru/obekty/osteklenie-lodzhii-rehau-grazio-baltiyskiy-bulvar-4",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Замена холодного остекления",
+          "url": "https://oknabutik.ru/zamena-holodnogo-ostekleniya"
+        },
+        {
+          "title": "Тёплый алюминий",
+          "url": "https://oknabutik.ru/teploe-alyuminievoe-osteklenie-balkonov-i-lodzhij"
+        },
+        {
+          "title": "Панорамные лоджии",
+          "url": "https://oknabutik.ru/panoramnoe-osteklenie-balkonov-i-lodzhij"
+        },
+        {
+          "title": "Утепление лоджии",
+          "url": "https://oknabutik.ru/uteplenie-balkona"
+        },
+        {
+          "title": "Найти жилой комплекс",
+          "url": "https://oknabutik.ru/osteklenie-balkonov-zhk"
+        },
+        {
+          "title": "Сохранение рисунка",
+          "url": "https://oknabutik.ru/zamena-ostekleniya-bez-izmeneniya-fasada-spb"
+        },
+        {
+          "title": "Частичная замена",
+          "url": "https://oknabutik.ru/zamena-chasti-balkonnogo-ostekleniya-spb"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "other_examples": [
+        {
+          "title": "Два окна и балконный блок в квартире Петербурга",
+          "summary": "Для комнат выбрали REHAU Grazio 70, а для выхода на уже остеклённый балкон — REHAU Blitz 60. В описании указаны мультифункциональные стеклопакеты 40 мм у окон.",
+          "url": "https://oknabutik.ru/obekty/okna-i-balkonnyy-blok-rehau-entuziastov-40k2",
+          "file": "examples/block.md",
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "related": [
+        "office",
+        "balcony",
+        "facade"
+      ]
+    },
+    {
+      "id": "windows",
+      "title": "Окна в квартиру или дом",
+      "question": "Как выбрать между ПВХ, деревом и тёплым алюминием?",
+      "summary": "Дайте всем подрядчикам один чертёж с размерами и открыванием. Попросите эскиз в каждом материале. Укажите, где будет улица, а где уже остеклённый балкон. Сравните толщину видимой рамы, свободный проход и полную стоимость установки.",
+      "guide": "guides/windows.md",
+      "template": "templates/window.md",
+      "example": {
+        "title": "Два окна и балконный блок в квартире Петербурга",
+        "summary": "Для комнат выбрали REHAU Grazio 70, а для выхода на уже остеклённый балкон — REHAU Blitz 60. В описании указаны мультифункциональные стеклопакеты 40 мм у окон.",
+        "url": "https://oknabutik.ru/obekty/okna-i-balkonnyy-blok-rehau-entuziastov-40k2",
+        "file": "examples/block.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "ПВХ",
+          "url": "https://oknabutik.ru/okna/plastikovye-okna"
+        },
+        {
+          "title": "Дерево",
+          "url": "https://oknabutik.ru/okna/derevyannye-okna"
+        },
+        {
+          "title": "Деревянные окна из лиственницы",
+          "url": "https://oknabutik.ru/okna/derevyannye-okna/derevyannye-okna-iz-listvennicy"
+        },
+        {
+          "title": "Алюминий",
+          "url": "https://oknabutik.ru/okna/alyuminievye-okna"
+        },
+        {
+          "title": "Профильные системы",
+          "url": "https://oknabutik.ru/brendy"
+        },
+        {
+          "title": "Балконный блок",
+          "url": "https://oknabutik.ru/balkonnyj-blok"
+        },
+        {
+          "title": "Дерево с накладкой",
+          "url": "https://oknabutik.ru/okna/derevyannye-okna/derevo-alyuminevye"
+        },
+        {
+          "title": "Алюминий с деревом",
+          "url": "https://oknabutik.ru/okna/alyumoderevyannye-okna"
+        },
+        {
+          "title": "Ламинация",
+          "url": "https://oknabutik.ru/okna/laminirovannye-okna"
+        },
+        {
+          "title": "Нестандартные формы",
+          "url": "https://oknabutik.ru/okna/nestandartnye-okna"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "glass",
+        "buildings",
+        "options"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "glass",
+      "title": "Стеклопакет, шум и солнце",
+      "question": "Что спросить, если окна спальни выходят на шумную дорогу?",
+      "summary": "Уточните, как будет проветриваться комната, и попросите характеристики всей конструкции при закрытой створке. Сравните две комплектации с одинаковыми рамами и монтажом. Запишите, что измеряли — стеклопакет, окно в сборе или шум в комнате.",
+      "guide": "guides/glass.md",
+      "template": "templates/window.md",
+      "example": {
+        "title": "Спальня у оживлённой дороги в Петербурге",
+        "summary": "Наружное остекление оставили. Со стороны комнаты установили дополнительный ряд остекления в виде подъёмно-сдвижного портала HS с акустическим стеклопакетом.",
+        "url": "https://oknabutik.ru/obekty/shumozashchitnye-okna-obvodnogo-kanala-106-stroenie-1",
+        "file": "examples/noise.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Стеклопакеты",
+          "url": "https://oknabutik.ru/steklopaket-vybor-cena"
+        },
+        {
+          "title": "Как читать формулы",
+          "url": "https://oknabutik.ru/kak-sravnivat-formuly-steklopaketov-v-kp-spb"
+        },
+        {
+          "title": "Улица с трафиком",
+          "url": "https://oknabutik.ru/shumoizolyacionnyy-steklopaket-dlya-dorogi-spb"
+        },
+        {
+          "title": "Стеклопакеты X-ONE",
+          "url": "https://oknabutik.ru/okna/x-one-steklopakty"
+        },
+        {
+          "title": "Солнечная сторона",
+          "url": "https://oknabutik.ru/solncezashchitnye-okna"
+        },
+        {
+          "title": "Стороны света в доме",
+          "url": "https://oknabutik.ru/steklopakety-po-storonam-sveta-kottedzh-spb"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "windows",
+        "service"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "buildings",
+      "title": "Старый фонд, типовые дома и новостройки Петербурга",
+      "question": "Можно ли заказать окно по серии дома или названию ЖК?",
+      "summary": "По серии удобно выбрать похожую схему для первого расчёта. Перед изготовлением нужны реальные размеры, состояние проёма и требования к наружному виду. Даже в одном подъезде отделка и следы прежнего ремонта различаются.",
+      "guide": "guides/buildings.md",
+      "template": "templates/window.md",
+      "example": {
+        "title": "Четырнадцать окон в мансарде в центре Петербурга",
+        "summary": "В мансарде использовали REHAU Diamant 80 в цвете RAL 8017. В публикации исполнителя указаны 14 окон и показаны узлы до отделки.",
+        "url": "https://oknabutik.ru/obekty/okna-rehau-diamant-bolshaya-konyushennaya-13",
+        "file": "examples/attic.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Серии домов",
+          "url": "https://oknabutik.ru/okna/okna-dlya-tipovyh-domov"
+        },
+        {
+          "title": "Старый фонд",
+          "url": "https://oknabutik.ru/okna-staryy-fond"
+        },
+        {
+          "title": "Новостройки",
+          "url": "https://oknabutik.ru/okna-v-novostroyke"
+        },
+        {
+          "title": "Балконы ЖК",
+          "url": "https://oknabutik.ru/osteklenie-balkonov-zhk"
+        },
+        {
+          "title": "Панельные дома",
+          "url": "https://oknabutik.ru/okna-panelnye-serii-spb"
+        },
+        {
+          "title": "Подбор по району",
+          "url": "https://oknabutik.ru/okna-vasileostrovskiy-rayon-spb"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "windows",
+        "loggia"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "portal",
+      "title": "Раздвижной портал из дома на террасу",
+      "question": "Как сравнить PSK, HS и складную дверь?",
+      "summary": "Сравните ширину свободного прохода, усилие на ручке, высоту порога и место, которое займут открытые створки. Для выхода из отапливаемой гостиной запросите разрез со стороны комнаты до настила террасы.",
+      "guide": "guides/portal.md",
+      "template": "templates/house.md",
+      "example": {
+        "title": "Коттедж с внутренним двором в Ленинградской области",
+        "region": "Ленинградская область",
+        "summary": "На одном объекте совместили обычные окна, угловые витражи и раздвижной выход. В публикации компании указаны 18 изделий в 14 позициях. Для окон использовали ALUTECH W72, для витражей — F50, для подъёмно-раздвижного портала — SL160. У профилей общий цвет RAL 7016.",
+        "file": "examples/house.md",
+        "url": "https://oknabutik.ru/obekty/alyuminievoe-ostekleniye-kottedzha-uyutnyy-bereg",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Сравнение PSK, HS и SL160",
+          "url": "https://oknabutik.ru/portalnye-dveri-psk-hs-sl160"
+        },
+        {
+          "title": "Портальные двери",
+          "url": "https://oknabutik.ru/portalnye-dveri"
+        },
+        {
+          "title": "Складные двери",
+          "url": "https://oknabutik.ru/skladnye-dveri-garmoshka"
+        },
+        {
+          "title": "Вода у порога",
+          "url": "https://oknabutik.ru/vodootvod-u-poroga-portala"
+        },
+        {
+          "title": "Приёмка портала",
+          "url": "https://oknabutik.ru/priemka-razdvizhnogo-portala-posle-montazha-spb"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "house",
+        "terrace",
+        "facade"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "terrace",
+      "title": "Терраса, веранда, беседка или зимний сад",
+      "question": "Какая система подойдёт для сезонной террасы?",
+      "summary": "Для летней защиты от ветра сравните раздвижные рамы и безрамные секции. Если веранда станет отапливаемой, сначала определите, где пройдёт наружная граница тёплой части дома. От этого зависит выбор рам, дверей, пола и кровли.",
+      "guide": "guides/terrace.md",
+      "template": "templates/terrace.md",
+      "example": null,
+      "sources": [
+        {
+          "title": "Террасы и веранды",
+          "url": "https://oknabutik.ru/osteklenie-terras-i-verand"
+        },
+        {
+          "title": "Беседки",
+          "url": "https://oknabutik.ru/osteklenie-besedok"
+        },
+        {
+          "title": "Зимние сады",
+          "url": "https://oknabutik.ru/ustrojstvo-zimnih-sadov"
+        },
+        {
+          "title": "Безрамные секции",
+          "url": "https://oknabutik.ru/osteklenie-terras-i-verand/bezramnoe-osteklenie-terras-i-verand"
+        },
+        {
+          "title": "Раздвижные рамы",
+          "url": "https://oknabutik.ru/osteklenie-terras-i-verand/razdvizhnoe-osteklenie-terras-i-verand"
+        },
+        {
+          "title": "Крыльцо",
+          "url": "https://oknabutik.ru/osteklenie-kryltsa"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "portal",
+        "house"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "office",
+      "title": "Кабинет на лоджии в Ленобласти",
+      "question": "Что заложить в смету для работы на лоджии зимой?",
+      "summary": "Разделите заказ на окна, утепление ограждений, обогрев, воздухообмен и отделку. Для каждой части укажите ответственного. Даже тёплые стеклопакеты сами по себе не определяют температуру рабочего места.",
+      "guide": "guides/office.md",
+      "template": "templates/loggia.md",
+      "example": {
+        "title": "Лоджия с графитовыми рамами и непрозрачным низом в Санкт-Петербурге",
+        "region": "Санкт-Петербург",
+        "summary": "В описании работ указаны десять рам высотой 2 730 мм. В четырёх есть поворотно-откидные створки. Снаружи выбран графитовый цвет RAL 7024. Верх заполнен стеклопакетами, снизу установлены белые сэндвич-панели.",
+        "file": "examples/loggia.md",
+        "url": "https://oknabutik.ru/obekty/osteklenie-lodzhii-rehau-grazio-baltiyskiy-bulvar-4",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Утепление",
+          "url": "https://oknabutik.ru/uteplenie-balkona"
+        },
+        {
+          "title": "После замены всё ещё холодно",
+          "url": "https://oknabutik.ru/posle-teplogo-ostekleniya-balkona-holodno"
+        },
+        {
+          "title": "Отделка",
+          "url": "https://oknabutik.ru/otdelka-balkona"
+        },
+        {
+          "title": "Замена наружных рам",
+          "url": "https://oknabutik.ru/zamena-holodnogo-ostekleniya"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "loggia",
+        "balcony"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "facade",
+      "title": "Фасадные витражи и второй свет",
+      "question": "Какие чертежи нужны для расчёта углового витража?",
+      "summary": "Приложите планы с осями, виды фасадов и разрез через угол и перекрытие в одной редакции. Витраж здесь означает большую остеклённую конструкцию, разделённую на поля. На виде отметьте границы стекла и непрозрачных участков.",
+      "guide": "guides/facade.md",
+      "template": "templates/architect.md",
+      "example": {
+        "title": "Коттедж с внутренним двором в Ленинградской области",
+        "region": "Ленинградская область",
+        "summary": "На одном объекте совместили обычные окна, угловые витражи и раздвижной выход. В публикации компании указаны 18 изделий в 14 позициях. Для окон использовали ALUTECH W72, для витражей — F50, для подъёмно-раздвижного портала — SL160. У профилей общий цвет RAL 7016.",
+        "file": "examples/house.md",
+        "url": "https://oknabutik.ru/obekty/alyuminievoe-ostekleniye-kottedzha-uyutnyy-bereg",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Светопрозрачные конструкции",
+          "url": "https://oknabutik.ru/konstrukcii"
+        },
+        {
+          "title": "Фасадное остекление",
+          "url": "https://oknabutik.ru/konstrukcii/fasadnoe-osteklenie"
+        },
+        {
+          "title": "Монтаж витражей",
+          "url": "https://oknabutik.ru/konstrukcii/montazh-vitrazhnyh-sistem"
+        },
+        {
+          "title": "ALUTECH F50",
+          "url": "https://oknabutik.ru/brendy/alt-f50"
+        },
+        {
+          "title": "Второй свет",
+          "url": "https://oknabutik.ru/osteklenie-vtorogo-sveta"
+        },
+        {
+          "title": "Для архитекторов",
+          "url": "https://oknabutik.ru/uslugi/dizayneram-arhitektoram"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "house",
+        "entrance"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "entrance",
+      "title": "Входные группы, двери и перегородки",
+      "question": "Как подготовить задание на стеклянный вход в магазин, кафе или офис?",
+      "summary": "Покажите путь посетителя с улицы, место открывания двери и границу отопления. Отделите наружную дверь, витрину, тамбур и внутренние перегородки. У каждого элемента свои размеры, требования к стеклу и условия работы.",
+      "guide": "guides/entrance.md",
+      "template": "templates/facade.md",
+      "example": null,
+      "sources": [
+        {
+          "title": "Входные двери",
+          "url": "https://oknabutik.ru/premium-dveri"
+        },
+        {
+          "title": "Витрины",
+          "url": "https://oknabutik.ru/vitriny-kommercheskie-pomeshcheniya"
+        },
+        {
+          "title": "Кафе и рестораны",
+          "url": "https://oknabutik.ru/osteklenie-kafe-i-restorana"
+        },
+        {
+          "title": "Перегородки",
+          "url": "https://oknabutik.ru/konstrukcii/steklyannye-peregorodki"
+        },
+        {
+          "title": "Производство и склады",
+          "url": "https://oknabutik.ru/osteklenie-proizvodstvennyh-zdaniy-i-skladov"
+        },
+        {
+          "title": "Пластиковые двери",
+          "url": "https://oknabutik.ru/plastikovye-dveri-spb"
+        },
+        {
+          "title": "Душевые перегородки",
+          "url": "https://oknabutik.ru/steklyannaya-dushevaya-peregorodka"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "facade",
+        "portal"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "service",
+      "title": "Ремонт, регулировка и замена деталей окна",
+      "question": "Как понять, достаточно ли регулировки или нужно менять стеклопакет?",
+      "summary": "Укажите, что именно изменилось и в каком положении створки. Попросите мастера разделить дефект прилегания, неисправность механизма и повреждение заполнения. В смете отделите работу от стоимости деталей.",
+      "guide": "guides/service.md",
+      "template": "templates/service.md",
+      "example": null,
+      "sources": [
+        {
+          "title": "Виды работ",
+          "url": "https://oknabutik.ru/uslugi"
+        },
+        {
+          "title": "Регулировка",
+          "url": "https://oknabutik.ru/uslugi/regulirovka-plastikovyh-okon"
+        },
+        {
+          "title": "Замена стеклопакетов",
+          "url": "https://oknabutik.ru/uslugi/zamena-steklopaketov"
+        },
+        {
+          "title": "Уплотнители",
+          "url": "https://oknabutik.ru/uslugi/zamena-uplotnitelya"
+        },
+        {
+          "title": "Фурнитура",
+          "url": "https://oknabutik.ru/uslugi/zamena-furnitury"
+        },
+        {
+          "title": "Дерево",
+          "url": "https://oknabutik.ru/uslugi/remont-derevyannyh-okon"
+        },
+        {
+          "title": "Алюминий",
+          "url": "https://oknabutik.ru/uslugi/remont-alyuminievyh-okon"
+        },
+        {
+          "title": "Балконные двери",
+          "url": "https://oknabutik.ru/uslugi/remont-balkonnoj-dveri"
+        },
+        {
+          "title": "Сетки",
+          "url": "https://oknabutik.ru/uslugi/moskitnye-setki"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "options",
+        "installation"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "installation",
+      "title": "От замера до приёмки окон",
+      "question": "Что согласовать до изготовления и что проверить после монтажа?",
+      "summary": "Закрепите размеры и открывание на подписанном эскизе после замера. До начала работ укажите, кто готовит проём, защищает комнату и восстанавливает отделку. В день приёмки сверяйте каждое окно со своей строкой.",
+      "guide": "guides/installation.md",
+      "template": "templates/window.md",
+      "example": {
+        "title": "Два окна в деревянном доме в Белоострове",
+        "summary": "В деревянном доме установили два окна REHAU Thermo со стеклопакетами 32 мм. В карточке есть заводская схема и фотографии монтажа.",
+        "url": "https://oknabutik.ru/obekty/okna-rehau-thermo-beloostrov-snt-zarya-2",
+        "file": "examples/woodhouse.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Замер",
+          "url": "https://oknabutik.ru/uslugi/zamer-okon"
+        },
+        {
+          "title": "Доставка",
+          "url": "https://oknabutik.ru/dostavka"
+        },
+        {
+          "title": "Монтаж",
+          "url": "https://oknabutik.ru/uslugi/montazh"
+        },
+        {
+          "title": "Зимний монтаж",
+          "url": "https://oknabutik.ru/uslugi/teplyj-zimnij-montazh"
+        },
+        {
+          "title": "Монтажный шов",
+          "url": "https://oknabutik.ru/montazhnyy-shov-okna"
+        },
+        {
+          "title": "Откосы",
+          "url": "https://oknabutik.ru/uslugi/otkosy"
+        },
+        {
+          "title": "Приёмка",
+          "url": "https://oknabutik.ru/priemka-okon-posle-montazha"
+        },
+        {
+          "title": "Гарантия",
+          "url": "https://oknabutik.ru/garantiya-na-okna"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "service",
+        "compare"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "options",
+      "title": "Фурнитура, сетки, жалюзи и рольставни",
+      "question": "Какие комплектующие нужно указать по каждой створке?",
+      "summary": "Пронумеруйте створки на чертеже со стороны помещения. Возле номера подпишите режим открывания, высоту ручки и нужные аксессуары. Проверьте, останется ли место для них после отделки откосов.",
+      "guide": "guides/options.md",
+      "template": "templates/window.md",
+      "example": {
+        "title": "Два окна и балконный блок в квартире Петербурга",
+        "summary": "Для комнат выбрали REHAU Grazio 70, а для выхода на уже остеклённый балкон — REHAU Blitz 60. В описании указаны мультифункциональные стеклопакеты 40 мм у окон.",
+        "url": "https://oknabutik.ru/obekty/okna-i-balkonnyy-blok-rehau-entuziastov-40k2",
+        "file": "examples/block.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Фурнитура",
+          "url": "https://oknabutik.ru/kakaya-furnitura-luchshe-dlya-plastikovyh-okon"
+        },
+        {
+          "title": "Сетки",
+          "url": "https://oknabutik.ru/uslugi/moskitnye-setki"
+        },
+        {
+          "title": "Жалюзи",
+          "url": "https://oknabutik.ru/uslugi/zhalyuzi"
+        },
+        {
+          "title": "Рольставни",
+          "url": "https://oknabutik.ru/uslugi/rolstavni"
+        },
+        {
+          "title": "Откосы",
+          "url": "https://oknabutik.ru/otkosy-na-okna"
+        },
+        {
+          "title": "Ручки и кремоны",
+          "url": "https://oknabutik.ru/uslugi/kremony-okna"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "windows",
+        "service"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "compare",
+      "title": "Как сравнить две сметы на остекление",
+      "question": "Что делать, если одна смета дешевле, но часть строк пропущена?",
+      "summary": "Отметьте неизвестные суммы и попросите расчёт на одинаковом чертеже. Пропуск в смете не означает нулевую стоимость. Итог имеет смысл сравнивать, когда обе стороны подтвердили состав работ.",
+      "guide": "guides/compare.md",
+      "template": "templates/house.md",
+      "example": null,
+      "sources": [
+        {
+          "title": "Проверка смет",
+          "url": "https://oknabutik.ru/kak-sravnit-smety-okon"
+        },
+        {
+          "title": "Почему различаются цены",
+          "url": "https://oknabutik.ru/pochemu-smety-na-okna-otlichayutsya"
+        },
+        {
+          "title": "Оплата",
+          "url": "https://oknabutik.ru/oplata"
+        },
+        {
+          "title": "Рассрочка",
+          "url": "https://oknabutik.ru/rassrochka"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "house",
+        "balcony",
+        "loggia",
+        "installation"
+      ],
+      "other_examples": []
+    },
+    {
+      "id": "verification",
+      "title": "Фотографии работ, документы и шоурум",
+      "question": "Где увидеть похожую работу и проверить состав предложения?",
+      "summary": "Подберите объект по задаче и найдите на фотографиях нужный узел. Сверьте серии профиля и стекла с описанием исполнителя. Для сравнения образцов в Петербурге согласуйте посещение шоурума на Бокситогорской улице, 2И заранее.",
+      "guide": "guides/verification.md",
+      "template": "templates/architect.md",
+      "example": {
+        "title": "Четырнадцать окон в мансарде в центре Петербурга",
+        "summary": "В мансарде использовали REHAU Diamant 80 в цвете RAL 8017. В публикации исполнителя указаны 14 окон и показаны узлы до отделки.",
+        "url": "https://oknabutik.ru/obekty/okna-rehau-diamant-bolshaya-konyushennaya-13",
+        "file": "examples/attic.md",
+        "checked_on": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Реализованные объекты",
+          "url": "https://oknabutik.ru/obekty"
+        },
+        {
+          "title": "Фотографии",
+          "url": "https://oknabutik.ru/vypolnennye-raboty"
+        },
+        {
+          "title": "Производство",
+          "url": "https://oknabutik.ru/nashe-proizvodstvo"
+        },
+        {
+          "title": "Сертификаты",
+          "url": "https://oknabutik.ru/sertifikaty"
+        },
+        {
+          "title": "Технические материалы",
+          "url": "https://oknabutik.ru/tehnicheskaya-dokumentaciya"
+        },
+        {
+          "title": "Вопросы и ответы",
+          "url": "https://oknabutik.ru/otveti-na-voprosi"
+        },
+        {
+          "title": "О компании",
+          "url": "https://oknabutik.ru/o-nas"
+        },
+        {
+          "title": "Контакты",
+          "url": "https://oknabutik.ru/kontakty"
+        },
+        {
+          "title": "Архитекторам",
+          "url": "https://oknabutik.ru/uslugi/dizayneram-arhitektoram"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "related": [
+        "compare",
+        "installation"
+      ],
+      "other_examples": []
+    }
+  ],
+  "additional_guides": [
+    {
+      "title": "Ведомость проёмов для проектировщика",
+      "file": "templates/architect.md",
+      "url": "https://oknabutik.ru/uslugi/dizayneram-arhitektoram"
+    },
+    {
+      "title": "Как читать каталог",
+      "file": "data/README.md"
+    }
+  ]
+}
